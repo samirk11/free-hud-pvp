@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segmented HUD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="all">
+<div class="hud-container">
+  <div class="ammo-box">
+    <div class="ammo-icon">
+        <span class="bullet"></span>
+    </div>
+    <div class="ammo-numbers">
+        <span id="numberammo">0</span>
+        <span class="ammo-label">AMMO</span>
+    </div>
+</div>
+
+    <div class="status-wrapper">
+        <div class="armor-segments" id="armorSegments">
+            <div class="segment"></div>
+            <div class="segment"></div>
+            <div class="segment"></div>
+            <div class="segment"></div>
+            <div class="segment"></div>
+            <div class="segment"></div>
+        </div>
+        
+        <div class="health-bar-container">
+            <div class="health-bar" id="healthBar"></div>
+        </div>
+        
+        <div class="percent-text" id="percentText">
+            HEALTH: 100% &nbsp;&nbsp; ARMOR: 100%
+        </div>
+    </div>
+</div>
+  </div>
+  <script src="script.js"></script>
+
+  
+</body>
+</html>
